@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lawson Screen &amp; Digital Products Case Study · Cassie Sanders</title>
+  <meta name="description" content="Case study: an ecommerce and UX modernization for Lawson Screen &amp; Digital Products, a national screen-printing supplier. Page sessions rose 22% and conversion rate rose 23%.">
+
+  <!-- CS favicon (favicons can't read CSS variables) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141012'/%3E%3Ctext x='32' y='42' font-size='26' font-family='monospace' font-weight='700' text-anchor='middle' fill='%23E8E0D4'%3ECS%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: Kanit (body, titles, subtitles) + Krona One (logo only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Krona+One&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Site styles: shared by every page, then this page's own -->
+  <link href="styles.css" rel="stylesheet">
+  <link href="case-study.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="progress-bar-top" id="progress" aria-hidden="true"></div>
+
+  <!-- NAV (fixed/sticky; same as index.html, links point back to the home page) -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar navbar-expand-md navbar-portfolio" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand logo" href="index.html" aria-label="Cassie Sanders, home"><span class="br br-l" aria-hidden="true">&lt;</span><span aria-hidden="true">CS</span><span class="br br-r" aria-hidden="true">&gt;</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link active" href="index.html#work">Work</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+      <div class="blob blob-3" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-fade mb-4"><a class="back-link" href="index.html#work"><span class="arrow-l" aria-hidden="true">←</span> All work</a></div>
+        <p class="hero-eyebrow hero-fade" style="--d:.1s">Case study</p>
+        <h1 class="case-title">
+          <span class="w" style="--i:0">Lawson</span>
+          <span class="w" style="--i:1">Screen</span>
+          <span class="w" style="--i:2">&amp;</span>
+          <span class="w l2" style="--i:3">Digital</span>
+          <span class="w l2" style="--i:4">Products</span>
+        </h1>
+        <p class="hero-subtitle hero-fade mb-0" style="--d:.7s">A complete ecommerce and UX modernization for a national screen-printing supplier, focused on clarity, product discoverability, and conversion performance.</p>
+
+        <dl class="case-meta hero-fade" style="--d:.85s">
+          <div><dt>Client</dt><dd>Lawson Screen &amp; Digital Products</dd></div><div><dt>Services</dt><dd>Web Design · Ecommerce · Digital Strategy</dd></div><div><dt>Focus</dt><dd>Clarity · Discoverability · Conversion</dd></div>
+        </dl>
+
+        <div class="hero-fade" style="--d:1s">
+          <div class="mockup" id="mockup">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true">
+                <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+                <span class="browser-title">Lawson Screen &amp; Digital Products</span>
+              </div>
+              <img src="images/lawson_cover_photo.jpg" alt="The redesigned Lawson Screen &amp; Digital Products website shown in a browser window">
+            </div>
+            <div class="float-chip chip-1"><span class="chip-num">+23%</span><span class="chip-label">Conversion rate</span></div>
+            <div class="float-chip chip-2"><span class="chip-num">+22%</span><span class="chip-label">Page sessions</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE CHALLENGE -->
+    <section id="challenge" class="case-paper" aria-labelledby="challenge-heading">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <p class="section-eyebrow">Overview</p>
+            <h2 id="challenge-heading" class="section-heading mb-0">The challenge</h2>
+          </div>
+          <div class="reveal" style="--d:.12s">
+            <p class="lead-text">Lawson’s website served thousands of customers but struggled with outdated layouts, inconsistent product pages, and a complex navigation system. The goal was to modernize the experience without disrupting long-standing customer habits.</p>
+            <ul class="pain-list" aria-label="Problem areas">
+              <li>Outdated layouts</li>
+              <li>Inconsistent product pages</li>
+              <li>A complex navigation system</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT I DID -->
+    <section id="approach" class="case-gray" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-eyebrow">Approach</p>
+          <h2 id="approach-heading" class="section-heading mb-0">What I did</h2>
+        </div>
+        <ul class="do-grid">
+          <li class="do-card reveal"><span class="do-icon" aria-hidden="true">✓</span>Redesigned product pages for clarity and conversion</li>
+          <li class="do-card reveal" style="--d:.08s"><span class="do-icon" aria-hidden="true">✓</span>Improved navigation and information hierarchy</li>
+          <li class="do-card reveal" style="--d:.16s"><span class="do-icon" aria-hidden="true">✓</span>Modernized category layouts and product groupings</li>
+          <li class="do-card reveal"><span class="do-icon" aria-hidden="true">✓</span>Enhanced support and documentation UX</li>
+          <li class="do-card reveal" style="--d:.08s"><span class="do-icon" aria-hidden="true">✓</span>Created a consistent visual system across high-volume pages</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="results" class="results" aria-labelledby="results-heading">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="container">
+        <div class="reveal">
+          <p class="section-eyebrow">Outcome</p>
+          <h2 id="results-heading" class="section-heading mb-0">Results</h2>
+        </div>
+        <div class="stat-grid">
+          <div class="stat reveal">
+            <span class="stat-num"><span class="count" data-to="22" data-prefix="+" data-suffix="%">+22%</span></span>
+            <p class="stat-label">Increase in page sessions</p>
+          </div>
+          <div class="stat reveal" style="--d:.1s">
+            <span class="stat-num"><span class="count" data-to="23" data-prefix="+" data-suffix="%">+23%</span></span>
+            <p class="stat-label">Increase in conversion rate</p>
+          </div>
+        </div>
+        <ul class="result-list reveal">
+          <li>Improved product discoverability and user flow</li>
+          <li>More cohesive brand experience across all digital touchpoints</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="case-paper" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-eyebrow">Gallery</p>
+          <h2 id="gallery-heading" class="section-heading mb-0">A closer look</h2>
+        </div>
+        <div class="shots">
+          <figure class="shot wide reveal">
+            <a class="shot-link" href="images/lawson/lawsonecom_hero.jpg" target="_blank" rel="noopener" aria-label="Open full-size image: Ecommerce homepage (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/lawson/lawsonecom_hero.jpg" alt="Redesigned Lawson ecommerce homepage hero" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>Ecommerce homepage</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <a class="shot-link" href="images/lawson/lawson-product-category-pg.jpg" target="_blank" rel="noopener" aria-label="Open full-size image: Product category page (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/lawson/lawson-product-category-pg.jpg" alt="Redesigned Lawson product category page" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>Product category page</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <a class="shot-link" href="images/lawson/estore_searchbar.jpg" target="_blank" rel="noopener" aria-label="Open full-size image: Intuitive search bar (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/lawson/estore_searchbar.jpg" alt="Lawson estore with an intuitive search bar" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>Intuitive search bar</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <a class="shot-link" href="images/lawson/eq_productpg1.jpg" target="_blank" rel="noopener" aria-label="Open full-size image: Product page (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/lawson/eq_productpg1.jpg" alt="Redesigned Lawson product page" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>Product page</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <a class="shot-link" href="images/lawson/eq_videosection.jpg" target="_blank" rel="noopener" aria-label="Open full-size image: Product video section (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/lawson/eq_videosection.jpg" alt="Video section on a Lawson product page" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>Product video section</span></figcaption>
+          </figure>
+          <figure class="shot wide reveal">
+            <a class="shot-link" href="images/lawson/customized_cart.jpg" target="_blank" rel="noopener" aria-label="Open full-size image: Customized cart (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/lawson/customized_cart.jpg" alt="Customized Lawson shopping cart" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>Customized cart</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEXT CASE STUDY -->
+    <section id="next" class="next-section" aria-labelledby="next-heading">
+      <div class="container">
+        <div class="next-head reveal">
+          <div>
+            <p class="section-eyebrow">Next case study</p>
+            <h2 id="next-heading" class="section-heading mb-0">Keep exploring</h2>
+          </div>
+          <a href="index.html#work">View all work <span aria-hidden="true">→</span></a>
+        </div>
+        <article class="work-card is-big reveal">
+          <img class="work-img" src="images/vatrix_responsive_enivornment3.jpg" alt="" loading="lazy">
+          <div class="work-overlay" aria-hidden="true"></div>
+          <div class="work-content">
+            <div class="work-top"><span class="work-arrow" aria-hidden="true">→</span></div>
+            <div>
+              <p class="work-tags"><span class="tag">Web Design</span><span class="tag">Web Build</span></p>
+              <h3><a class="stretched-link" href="vatrix.html">Vatrix</a></h3>
+              <p class="work-desc">A refreshed, responsive web presence for a technology service provider, with clearer hierarchy and a scalable component system.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CLOSING CALL TO ACTION -->
+    <section id="cta" class="contact text-center" aria-labelledby="cta-heading">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="container">
+        <div class="mx-auto reveal" style="max-width: 40rem;">
+          <p class="section-eyebrow justify-content-center">Contact</p>
+          <h2 id="cta-heading" class="section-heading mb-4">Let’s work together.</h2>
+          <p class="contact-lead mb-4 mx-auto">Have a project in mind? Send a note and let’s talk about it.</p>
+          <div class="d-flex flex-wrap justify-content-center align-items-center gap-4">
+            <a href="index.html#contact" class="btn btn-brand btn-lg">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="mail" href="mailto:cassiesanders145@gmail.com">cassiesanders145@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div class="d-flex align-items-center flex-wrap justify-content-center gap-1">
+        <a class="logo logo-sm" href="index.html" aria-label="Cassie Sanders, home"><span class="br br-l" aria-hidden="true">&lt;</span><span aria-hidden="true">CS</span><span class="br br-r" aria-hidden="true">&gt;</span></a>
+        <p class="mb-0">&copy; <span id="year">2026</span> Cassie Sanders. All rights reserved.</p>
+      </div>
+      <ul class="list-inline mb-0">
+        <li class="list-inline-item"><a href="CSandersResume.pdf">Resume</a></li>
+        <li class="list-inline-item"><a href="mailto:cassiesanders145@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var canHover = window.matchMedia('(hover: hover)').matches;
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      /* Sticky header: turns to frosted glass after scrolling; progress bar */
+      var header = document.getElementById('site-header');
+      var bar = document.getElementById('progress');
+      function onScroll() {
+        header.classList.toggle('scrolled', window.scrollY > 10);
+        if (!reduce) {
+          var h = document.documentElement.scrollHeight - window.innerHeight;
+          bar.style.transform = 'scaleX(' + (h > 0 ? window.scrollY / h : 0) + ')';
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      /* Count-up numbers (final values are already in the HTML) */
+      var counters = document.querySelectorAll('.count');
+      function format(el, v) { el.textContent = (el.dataset.prefix || '') + v + (el.dataset.suffix || ''); }
+      function runCounter(el) {
+        var to = Number(el.dataset.to), start = null, dur = 1400;
+        function step(t) {
+          if (start === null) start = t;
+          var p = Math.min((t - start) / dur, 1);
+          format(el, Math.round(to * (1 - Math.pow(1 - p, 3))));
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      /* Scroll reveal */
+      var items = document.querySelectorAll('.reveal');
+      if (reduce || !('IntersectionObserver' in window)) {
+        items.forEach(function (i) { i.classList.add('in'); });
+      } else {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        items.forEach(function (i) { io.observe(i); });
+
+        counters.forEach(function (c) { format(c, 0); });
+        var cio = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { runCounter(e.target); cio.unobserve(e.target); }
+          });
+        }, { threshold: 0.6 });
+        counters.forEach(function (c) { cio.observe(c); });
+      }
+
+      if (reduce || !canHover) return;
+
+      /* Cursor spotlight on the next-case-study card */
+      document.querySelectorAll('.work-card').forEach(function (card) {
+        card.addEventListener('pointermove', function (e) {
+          var r = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+        });
+      });
+
+      /* 3D tilt on the hero mockup (tablet and up) */
+      var mock = document.getElementById('mockup');
+      var browser = mock && mock.querySelector('.browser');
+      if (browser && window.matchMedia('(min-width: 768px)').matches) {
+        mock.addEventListener('pointermove', function (e) {
+          var r = mock.getBoundingClientRect();
+          var x = (e.clientX - r.left) / r.width - 0.5;
+          var y = (e.clientY - r.top) / r.height - 0.5;
+          browser.style.transform = 'perspective(1400px) rotateY(' + (x * 10).toFixed(2) + 'deg) rotateX(' + (5 - y * 8).toFixed(2) + 'deg)';
+        });
+        mock.addEventListener('pointerleave', function () { browser.style.transform = ''; });
+      }
+    })();
+  </script>
+</body>
+</html>

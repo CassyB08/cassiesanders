@@ -1,226 +1,351 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="description" content="Cassie Sanders' Portfolio">
-<meta name="keywords" content="Web design, graphic design">
-<meta name="author" content="Cassandra Sanders">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unigroup × National Broadband Case Study · Cassie Sanders</title>
+  <meta name="description" content="Case study: co-branded WordPress landing pages for United Van Lines and Mayflower in partnership with National Broadband, built to guide customers to internet and TV setup after a move.">
 
-<title>Unigroup Case Study · Cassie Sanders</title>
+  <!-- CS favicon (favicons can't read CSS variables) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141012'/%3E%3Ctext x='32' y='42' font-size='26' font-family='monospace' font-weight='700' text-anchor='middle' fill='%23E8E0D4'%3ECS%3C/text%3E%3C/svg%3E">
 
-<!-- Bootstrap 4 CSS -->
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
-<link rel="stylesheet" href="css/global.css">
+  <!-- Fonts: Kanit (body, titles, subtitles) + Krona One (logo only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Krona+One&display=swap" rel="stylesheet">
 
+  <!-- Bootstrap 5.3 via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-<style>
-
-  a span.brand-name {
-    color: black;
-    font-size: 20px;
-    font-weight: 600;
-} 
-  :root {
-    --text: #1a1a1a;
-    --subtle: #555;
-    --accent: #7a3b2f;
-    --bg: #ffffff;
-    --card-bg: #f7f7f7;
-    --border: #e5e5e5;
-    --footer-bg: #000000;
-    --footer-text: #ffffff;
-    --radius: 12px;
-    --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  }
-
-  body {
-    margin: 0;
-    font-family: var(--font);
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-  }
-
-  /* Page Wrapper */
-  .case-wrapper {
-    max-width: 900px;
-    margin: 60px auto;
-    padding: 0 20px;
-  }
-
-  /* Section Titles */
-  .section-title {
-    font-size: 2rem;
-    font-weight: 600;
-    margin-bottom: 16px;
-  }
-
-  /* Hero */
-  .case-hero {
-    text-align: left;
-    margin-bottom: 60px;
-    padding-bottom: 40px;
-    border-bottom: 2px double var(--accent);
-  }
-
-  .case-hero h1 {
-    font-size: 2.75rem;
-    font-weight: 600;
-    line-height: 1.3;
-    margin-bottom: 16px;
-  }
-
-  .case-hero p {
-    font-size: 1.25rem;
-    color: var(--subtle);
-  }
-
-  /* Footer */
-  footer {
-    background: var(--footer-bg);
-    color: var(--footer-text);
-    text-align: center;
-    padding: 20px;
-    margin-top: 80px;
-    font-size: 14px;
-  }
-
-      /* Full Images */
-  .full-image {
-    display:block;
-    width: 100%;
-    border-radius: var(--radius);
-    margin-bottom: 40px;
-  }
-</style>
-  <!-- Header & Footer Components -->
-<script src="js/header.js" defer></script>
-<script src="js/footer.js" defer></script>
+  <!-- Site styles: shared by every page, then this page's own -->
+  <link href="styles.css" rel="stylesheet">
+  <link href="case-study.css" rel="stylesheet">
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="progress-bar-top" id="progress" aria-hidden="true"></div>
 
-<header-component></header-component>
-
-<div class="case-wrapper">
-
-  <!-- HERO -->
-  <section class="case-hero">
-    <div class="row">
-      <div class="col-12 col-lg-6">
-    <h1> Unigroup × National Broadband</h1>
-    <p>
-  A co‑branded landing page system built for two of the nation’s most recognized relocation brands — United Van Lines and Mayflower — in partnership with National Broadband. Designed and developed in WordPress, these pages serve as a seamless post‑move touchpoint, guiding customers toward internet and TV setup during or after their relocation. </p>
-      </div>
-      <div class="col-12 col-lg-6">
-        <div class="case-cover">
-          <img class="full-image" src="images/unigroup_hero.jpg" alt="unigroup-cover-img" />
+  <!-- NAV (fixed/sticky; same as index.html, links point back to the home page) -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar navbar-expand-md navbar-portfolio" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand logo" href="index.html" aria-label="Cassie Sanders, home"><span class="br br-l" aria-hidden="true">&lt;</span><span aria-hidden="true">CS</span><span class="br br-r" aria-hidden="true">&gt;</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link active" href="index.html#work">Work</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+          </ul>
         </div>
       </div>
-  </section>
+    </nav>
+  </header>
 
-  <!-- CHALLENGE -->
-  <section class="mb-5">
-    <h2 class="section-title">The Challenge</h2>
-    <p class="text-muted">
-<strong>Designing for Two Distinct Brands Under One Parent Company</strong><br>
-Unigroup owns both United Van Lines and Mayflower, each with its own brand identity, color palette, typography, and tone. 
-National Broadband partnered with both brands to offer internet and TV consultation services to customers after a move.
-The challenge was to create two separate landing pages that:</p>
-<ul class="text-muted">
-    <li>Felt authentic to each brand</li>
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+      <div class="blob blob-3" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-fade mb-4"><a class="back-link" href="index.html#work"><span class="arrow-l" aria-hidden="true">←</span> All work</a></div>
+        <p class="hero-eyebrow hero-fade" style="--d:.1s">Case study</p>
+        <h1 class="case-title">
+          <span class="w" style="--i:0">Unigroup</span>
+          <span class="w" style="--i:1">×</span>
+          <span class="w l2" style="--i:2">National</span>
+          <span class="w l2" style="--i:3">Broadband</span>
+        </h1>
+        <p class="hero-subtitle hero-fade mb-0" style="--d:.7s">A co-branded landing page system built for two of the nation’s most recognized relocation brands, United Van Lines and Mayflower, in partnership with National Broadband. Designed and developed in WordPress, these pages serve as a seamless post-move touchpoint, guiding customers toward internet and TV setup during or after their relocation.</p>
 
-<li>Maintained National Broadband’s identity</li>
+        <dl class="case-meta hero-fade" style="--d:.85s">
+          <div><dt>Client</dt><dd>Unigroup × National Broadband</dd></div><div><dt>Services</dt><dd>UX/UI · Co-Branding · WordPress Build</dd></div><div><dt>Focus</dt><dd>Conversion · Co-branding · Mobile</dd></div>
+        </dl>
 
-<li>Built trust through clear co‑branding</li>
-
-<li>Converted users coming from email campaigns</li>
-
-<li>Worked flawlessly on mobile</li>
-
-<li>Allowed customers to reach a sales associate during or after business hours</li>
-
- <p class="text-muted">This required careful balance — honoring each brand’s guidelines while still creating a unified, conversion‑focused experience.
-    </p>
-  </section>
-
-  <!-- WHAT I DID -->
-  <section class="mb-5">
-    <h2 class="section-title">What I Did</h2>
-      <p class="text-muted"><strong>UX, UI, Co‑Branding, and WordPress Build</strong></p>
-    <ul class="text-muted">
-   <li>Designed responsive co‑branded landing pages for United Van Lines and Mayflower</li>
-
-<li>Built the pages in WordPress for fast deployment and easy updates</li>
-
-<li>Created a shared component system that adapted to each brand’s visual identity</li>
-
-<li>Worked closely with the National Broadband content team to refine messaging</li>
-
-<li>Ensured clear information hierarchy and intuitive user flow</li>
-
-<li>Implemented prominent CTAs and contact options for both business hours and after‑hours support</li>
-
-<li>Used side‑by‑side logo placement and brand‑specific color palettes to establish trust</li>
-
-<li>Ensured accessibility and mobile‑first performance</li>
-    </ul>
-  </section>
-
-  <!-- RESULTS -->
-  <section class="mb-5">
-    <h2 class="section-title">Results</h2>
-      <p class="text-muted"><strong>Clearer Communication, Stronger Trust, Higher Conversion</strong></p>
-    <ul class="text-muted">
-      <li>Two fully responsive landing pages aligned with three brands</li>
-    <li>Improved customer understanding of the partnership</li>
-    <li>Increased lead capture through optimized forms and CTAs</li>
-    <li>Consistent brand experience across email → landing page → sales flow</li>
-    <li>A scalable WordPress structure that can support future co‑branded pages</li>
-    </ul>
-  </section>
-
-  <!-- IMAGES -->
-  <section class="gallery mb-5">
-    <div class="row">
-      <div class="col-12 col-lg-4">
-        <img src="images/unigroup/mayflower_con3thmb.jpg" class="full-image" alt="Mayflower on hours sales form concept">
+        <div class="hero-fade" style="--d:1s">
+          <div class="mockup" id="mockup">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true">
+                <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+                <span class="browser-title">Unigroup × National Broadband</span>
+              </div>
+              <img src="images/unigroup_hero.jpg" alt="The co-branded Unigroup and National Broadband landing page shown in a browser window">
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="col-12 col-lg-4">
-        <img src="images/unigroup/mayflower_concept2.png" class="full-image" alt="Mayflower off hours sales form concept">
+    </section>
+
+    <!-- THE CHALLENGE -->
+    <section id="challenge" class="case-paper" aria-labelledby="challenge-heading">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <p class="section-eyebrow">Overview</p>
+            <h2 id="challenge-heading" class="section-heading mb-0">The challenge</h2>
+          </div>
+          <div class="reveal" style="--d:.12s">
+            <p class="lead-text"><strong>Designing for two distinct brands under one parent company.</strong><br>Unigroup owns both United Van Lines and Mayflower, each with its own brand identity, color palette, typography, and tone. National Broadband partnered with both brands to offer internet and TV consultation services to customers after a move. The challenge was to create two separate landing pages that:</p>
+            <ul class="pain-list" aria-label="Problem areas">
+              <li>Felt authentic to each brand</li>
+              <li>Maintained National Broadband’s identity</li>
+              <li>Built trust through clear co-branding</li>
+              <li>Converted users coming from email campaigns</li>
+              <li>Worked flawlessly on mobile</li>
+              <li>Allowed customers to reach a sales associate during or after business hours</li>
+            </ul>
+            <p class="mt-4 mb-0 challenge-after">This required careful balance: honoring each brand’s guidelines while still creating a unified, conversion-focused experience.</p>
+          </div>
+        </div>
       </div>
-      <div class="col-12 col-lg-4">
-         <img src="images/unigroup/screencapture-nationalbroadband-mayflower-2022-05-08-20_52_05.png" class="full-image" alt="Mayflower Offical on hours page">
+    </section>
+
+    <!-- WHAT I DID -->
+    <section id="approach" class="case-gray" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-eyebrow">Approach</p>
+          <h2 id="approach-heading" class="section-heading mb-0">What I did</h2>
+          <p class="sec-sub">UX, UI, Co-Branding, and WordPress Build</p>
+        </div>
+        <ul class="do-grid cols-4">
+          <li class="do-card reveal"><span class="do-icon" aria-hidden="true">✓</span>Designed responsive co-branded landing pages for United Van Lines and Mayflower</li>
+          <li class="do-card reveal" style="--d:.08s"><span class="do-icon" aria-hidden="true">✓</span>Built the pages in WordPress for fast deployment and easy updates</li>
+          <li class="do-card reveal" style="--d:.16s"><span class="do-icon" aria-hidden="true">✓</span>Created a shared component system that adapted to each brand’s visual identity</li>
+          <li class="do-card reveal"><span class="do-icon" aria-hidden="true">✓</span>Worked closely with the National Broadband content team to refine messaging</li>
+          <li class="do-card reveal" style="--d:.08s"><span class="do-icon" aria-hidden="true">✓</span>Ensured clear information hierarchy and intuitive user flow</li>
+          <li class="do-card reveal" style="--d:.16s"><span class="do-icon" aria-hidden="true">✓</span>Implemented prominent CTAs and contact options for both business hours and after-hours support</li>
+          <li class="do-card reveal"><span class="do-icon" aria-hidden="true">✓</span>Used side-by-side logo placement and brand-specific color palettes to establish trust</li>
+          <li class="do-card reveal" style="--d:.08s"><span class="do-icon" aria-hidden="true">✓</span>Ensured accessibility and mobile-first performance</li>
+        </ul>
       </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="results" class="results" aria-labelledby="results-heading">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="container">
+        <div class="reveal">
+          <p class="section-eyebrow">Outcome</p>
+          <h2 id="results-heading" class="section-heading mb-0">Results</h2>
+          <p class="sec-sub">Clearer communication, stronger trust, higher conversion</p>
+        </div>
+        <ul class="result-list reveal">
+          <li>Two fully responsive landing pages aligned with three brands</li>
+          <li>Improved customer understanding of the partnership</li>
+          <li>Increased lead capture through optimized forms and CTAs</li>
+          <li>Consistent brand experience across email → landing page → sales flow</li>
+          <li>A scalable WordPress structure that can support future co-branded pages</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="case-paper" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-eyebrow">Gallery</p>
+          <h2 id="gallery-heading" class="section-heading mb-0">A closer look</h2>
+        </div>
+        <div class="shots">
+          <figure class="shot reveal">
+            <a class="shot-link" href="images/unigroup/mayflower_con3thmb.jpg" target="_blank" rel="noopener" aria-label="Open full-size image: Mayflower: on-hours sales form concept (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/unigroup/mayflower_con3thmb.jpg" alt="Mayflower on-hours sales form concept" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>Mayflower: on-hours sales form concept</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <a class="shot-link" href="images/unigroup/mayflower_concept2.png" target="_blank" rel="noopener" aria-label="Open full-size image: Mayflower: off-hours sales form concept (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/unigroup/mayflower_concept2.png" alt="Mayflower off-hours sales form concept" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>Mayflower: off-hours sales form concept</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <a class="shot-link" href="images/unigroup/screencapture-nationalbroadband-mayflower-2022-05-08-20_52_05.png" target="_blank" rel="noopener" aria-label="Open full-size image: Mayflower: final on-hours page (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/unigroup/screencapture-nationalbroadband-mayflower-2022-05-08-20_52_05.png" alt="Mayflower official on-hours page" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>Mayflower: final on-hours page</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <a class="shot-link" href="images/unigroup/united_internet_offhours2.png" target="_blank" rel="noopener" aria-label="Open full-size image: United Van Lines: mid-section callout concept (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/unigroup/united_internet_offhours2.png" alt="United Van Lines on-hours mid-section callout concept" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>United Van Lines: mid-section callout concept</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <a class="shot-link" href="images/unigroup/unitedvanlines_form.jpg" target="_blank" rel="noopener" aria-label="Open full-size image: United Van Lines: off-hours sales form concept (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/unigroup/unitedvanlines_form.jpg" alt="United Van Lines off-hours sales form concept" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>United Van Lines: off-hours sales form concept</span></figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <a class="shot-link" href="images/unigroup/screencapture-nationalbroadband-united-van-lines-2022-05-07-13_02_33.png" target="_blank" rel="noopener" aria-label="Open full-size image: United Van Lines: final on-hours page (opens in a new tab)">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div>
+                <img src="images/unigroup/screencapture-nationalbroadband-united-van-lines-2022-05-07-13_02_33.png" alt="United Van Lines official on-hours page" loading="lazy">
+              </div>
+            </a>
+            <figcaption><span>United Van Lines: final on-hours page</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEXT CASE STUDY -->
+    <section id="next" class="next-section" aria-labelledby="next-heading">
+      <div class="container">
+        <div class="next-head reveal">
+          <div>
+            <p class="section-eyebrow">Next case study</p>
+            <h2 id="next-heading" class="section-heading mb-0">Keep exploring</h2>
+          </div>
+          <a href="index.html#work">View all work <span aria-hidden="true">→</span></a>
+        </div>
+        <article class="work-card is-big reveal">
+          <img class="work-img" src="images/swarth_hero.jpg" alt="" loading="lazy">
+          <div class="work-overlay" aria-hidden="true"></div>
+          <div class="work-content">
+            <div class="work-top"><span class="work-arrow" aria-hidden="true">→</span></div>
+            <div>
+              <p class="work-tags"><span class="tag">Branding</span><span class="tag">Web Design</span></p>
+              <h3><a class="stretched-link" href="swarth.html">Sarah Warth</a></h3>
+              <p class="work-desc">A brand identity and custom website for a still-life artist, with a logo, gallery system and commission inquiry flow.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CLOSING CALL TO ACTION -->
+    <section id="cta" class="contact text-center" aria-labelledby="cta-heading">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="container">
+        <div class="mx-auto reveal" style="max-width: 40rem;">
+          <p class="section-eyebrow justify-content-center">Contact</p>
+          <h2 id="cta-heading" class="section-heading mb-4">Let’s work together.</h2>
+          <p class="contact-lead mb-4 mx-auto">Have a project in mind? Send a note and let’s talk about it.</p>
+          <div class="d-flex flex-wrap justify-content-center align-items-center gap-4">
+            <a href="index.html#contact" class="btn btn-brand btn-lg">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="mail" href="mailto:cassiesanders145@gmail.com">cassiesanders145@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div class="d-flex align-items-center flex-wrap justify-content-center gap-1">
+        <a class="logo logo-sm" href="index.html" aria-label="Cassie Sanders, home"><span class="br br-l" aria-hidden="true">&lt;</span><span aria-hidden="true">CS</span><span class="br br-r" aria-hidden="true">&gt;</span></a>
+        <p class="mb-0">&copy; <span id="year">2026</span> Cassie Sanders. All rights reserved.</p>
+      </div>
+      <ul class="list-inline mb-0">
+        <li class="list-inline-item"><a href="CSandersResume.pdf">Resume</a></li>
+        <li class="list-inline-item"><a href="mailto:cassiesanders145@gmail.com">Email</a></li>
+      </ul>
     </div>
+  </footer>
 
-    <div class="row">
-      <div class="col-12 col-lg-4">
-        <img src="images/unigroup/united_internet_offhours2.png" class="full-image" alt="Unigroup Van Lines on hours mid section call out concept">
-      </div>
-      <div class="col-12 col-lg-4">
-        <img src="images/unigroup/unitedvanlines_form.jpg" class="full-image" alt="Unigroup Van Lines off hours sales form concept">
-      </div>
-         <div class="col-12 col-lg-4">
-        <img src="images/unigroup/screencapture-nationalbroadband-united-van-lines-2022-05-07-13_02_33.png" class="full-image" alt="Van Lines Offical on hours page">
-      </div>
-    </div>
-  </section>
-  <div class="case-nav d-flex justify-content-between mt-5">
-  <a href="vatrix.html" class="btn btn-outline-secondary">← View Previous Case Study</a>
-  <a href="swarth.html" class="btn btn-primary">Next Case Study →</a>
-</div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var canHover = window.matchMedia('(hover: hover)').matches;
+      document.getElementById('year').textContent = new Date().getFullYear();
 
-</div>
+      /* Sticky header: turns to frosted glass after scrolling; progress bar */
+      var header = document.getElementById('site-header');
+      var bar = document.getElementById('progress');
+      function onScroll() {
+        header.classList.toggle('scrolled', window.scrollY > 10);
+        if (!reduce) {
+          var h = document.documentElement.scrollHeight - window.innerHeight;
+          bar.style.transform = 'scaleX(' + (h > 0 ? window.scrollY / h : 0) + ')';
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
 
-<footer-component></footer-component>
+      /* Count-up numbers (final values are already in the HTML) */
+      var counters = document.querySelectorAll('.count');
+      function format(el, v) { el.textContent = (el.dataset.prefix || '') + v + (el.dataset.suffix || ''); }
+      function runCounter(el) {
+        var to = Number(el.dataset.to), start = null, dur = 1400;
+        function step(t) {
+          if (start === null) start = t;
+          var p = Math.min((t - start) / dur, 1);
+          format(el, Math.round(to * (1 - Math.pow(1 - p, 3))));
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
 
-<!-- Bootstrap 4 JS -->
-<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+      /* Scroll reveal */
+      var items = document.querySelectorAll('.reveal');
+      if (reduce || !('IntersectionObserver' in window)) {
+        items.forEach(function (i) { i.classList.add('in'); });
+      } else {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        items.forEach(function (i) { io.observe(i); });
 
+        counters.forEach(function (c) { format(c, 0); });
+        var cio = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { runCounter(e.target); cio.unobserve(e.target); }
+          });
+        }, { threshold: 0.6 });
+        counters.forEach(function (c) { cio.observe(c); });
+      }
+
+      if (reduce || !canHover) return;
+
+      /* Cursor spotlight on the next-case-study card */
+      document.querySelectorAll('.work-card').forEach(function (card) {
+        card.addEventListener('pointermove', function (e) {
+          var r = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+        });
+      });
+
+      /* 3D tilt on the hero mockup (tablet and up) */
+      var mock = document.getElementById('mockup');
+      var browser = mock && mock.querySelector('.browser');
+      if (browser && window.matchMedia('(min-width: 768px)').matches) {
+        mock.addEventListener('pointermove', function (e) {
+          var r = mock.getBoundingClientRect();
+          var x = (e.clientX - r.left) / r.width - 0.5;
+          var y = (e.clientY - r.top) / r.height - 0.5;
+          browser.style.transform = 'perspective(1400px) rotateY(' + (x * 10).toFixed(2) + 'deg) rotateX(' + (5 - y * 8).toFixed(2) + 'deg)';
+        });
+        mock.addEventListener('pointerleave', function () { browser.style.transform = ''; });
+      }
+    })();
+  </script>
 </body>
 </html>
-
