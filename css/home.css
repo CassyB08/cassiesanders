@@ -1,0 +1,92 @@
+/* =========================================================
+   home.css: styles used only on index.html
+   (load after styles.css)
+   ========================================================= */
+
+.hero .container { container-type: inline-size; }
+
+/* Main hero headline (your name) */
+.hero-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 6rem;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+}
+.hero h1.name {
+  color: var(--color-on-dark); text-transform: uppercase;
+  font-size: min(6rem, 9.4vw); /* fallback cap */
+  font-size: min(6rem, 10.6cqw); /* cap = a share of the container width, so the name always stays on one line */
+  white-space: nowrap;
+}
+.hero h1.name .w { display: inline-block; animation: wordIn .9s var(--ease) both; animation-delay: calc(var(--i) * 140ms + 100ms); }
+.hero h1.name .l2 { color: var(--color-accent-bright); }
+@keyframes wordIn { from { opacity: 0; transform: translateY(0.35em); } to { opacity: 1; transform: none; } }
+
+.scroll-cue { display: inline-flex; flex-direction: column; align-items: center; gap: 0.6rem; margin-top: 2.5rem; color: var(--color-beige); text-decoration: none; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.25em; text-transform: uppercase; }
+.scroll-cue:hover { color: var(--color-on-dark); }
+.scroll-cue .line { width: 2px; height: 2.75rem; background: color-mix(in srgb, var(--color-on-dark) 28%, transparent); position: relative; overflow: hidden; border-radius: 2px; }
+.scroll-cue .line::after { content: ""; position: absolute; left: 0; top: -100%; width: 100%; height: 100%; background: var(--color-accent-bright); animation: cue 1.8s var(--ease) infinite; }
+@keyframes cue { to { top: 100%; } }
+
+.mockup-caption { margin: 1.25rem 0 0; text-align: center; }
+.mockup-caption a { color: var(--color-beige); font-weight: 600; text-underline-offset: 5px; }
+.mockup-caption a:hover { color: var(--color-on-dark); }
+
+/* ---------- Marquee (crimson band) ---------- */
+.marquee { background: var(--color-accent); color: var(--color-on-dark); overflow: hidden; padding-block: 1rem; }
+.marquee-track { display: flex; width: max-content; animation: marquee 32s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-group { display: flex; flex-shrink: 0; align-items: center; }
+.marquee span { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.1rem, 2.4vw, 1.5rem); white-space: nowrap; padding-inline: 1.25rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.marquee .sep { color: var(--color-beige); padding-inline: 0; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* ---------- Work: bento grid (light section) ---------- */
+.work-section { background: var(--color-paper); }
+.work-section .section-heading { color: var(--color-primary); }
+.work-section .section-eyebrow { color: var(--color-accent); }
+.work-grid { display: grid; gap: 1.25rem; grid-template-columns: 1fr; grid-auto-rows: 22rem; }
+@media (min-width: 768px) { .work-grid { grid-template-columns: repeat(2, 1fr); } .c-lawson { grid-column: 1 / -1; } }
+@media (min-width: 992px) {
+  .work-grid { grid-template-columns: repeat(12, 1fr); grid-template-rows: 15rem 15rem 19rem; grid-auto-rows: 15rem; }
+  .c-lawson   { grid-column: 1 / span 7;  grid-row: 1 / span 2; }
+  .c-vatrix   { grid-column: 8 / span 5;  grid-row: 1; }
+  .c-unigroup { grid-column: 8 / span 5;  grid-row: 2; }
+  .c-warth    { grid-column: 1 / span 5;  grid-row: 3; }
+  .c-church   { grid-column: 6 / span 7;  grid-row: 3; }
+}
+
+/* ---------- About (light gray, photo beside text) ---------- */
+.about { background: var(--color-gray-light); color: var(--color-primary); overflow: hidden; }
+.about h2, .about h3 { color: var(--color-primary); }
+.about .section-eyebrow { color: var(--color-accent-dark); }
+.about .text-muted-custom { color: var(--color-muted); }
+.about-grid { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 480px) { .about-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 5vw, 4.5rem); } }
+.about-photo { --o: clamp(0.5rem, 1.6vw, 1.25rem); position: relative; margin: 0 auto; max-width: 28rem; animation: bob 7s ease-in-out infinite; }
+.about-photo::before { /* offset tan frame */
+  content: ""; position: absolute; inset: var(--o) calc(var(--o) * -1) calc(var(--o) * -1) var(--o); border-radius: 2rem;
+  background: var(--color-accent); z-index: 0; transform: rotate(3deg);
+}
+.about-photo img { position: relative; z-index: 1; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2rem; display: block; background: var(--color-tint); }
+@keyframes bob { 50% { transform: translateY(-0.75rem); } }
+.about-lead { font-size: clamp(1rem, 1.7vw, 1.25rem); }
+.skill-chip {
+  display: inline-block; padding: 0.4rem 1rem; margin: 0 0.4rem 0.6rem 0;
+  background: var(--color-accent); color: var(--color-on-dark); border: 1px solid var(--color-accent);
+  border-radius: 999px; font-weight: 600; font-size: 0.9rem; transition: transform .25s var(--ease), background-color .25s, color .25s, border-color .25s;
+}
+.skill-chip:hover { transform: translateY(-3px); background: var(--color-primary); color: var(--color-on-dark); border-color: var(--color-primary); }
+
+.form-card { background: var(--color-surface); color: var(--color-text); border-radius: 1.75rem; padding: clamp(1.5rem, 4vw, 2.5rem); box-shadow: 0 2rem 4rem -1.5rem color-mix(in srgb, black 60%, transparent); }
+.form-label { font-weight: 600; color: var(--color-primary); }
+.form-control { background: var(--color-surface); border: 1.5px solid var(--color-muted); color: var(--color-text); border-radius: 0.9rem; padding: 0.75rem 1rem; }
+.form-control:focus { border-color: var(--color-primary); box-shadow: 0 0 0 0.25rem color-mix(in srgb, var(--color-accent) 30%, transparent); }
+
+/* Featured project title is larger */
+.c-lawson h3 { font-size: clamp(1.6rem, 3vw, 2.4rem); }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { width: auto; flex-wrap: wrap; }
+}
